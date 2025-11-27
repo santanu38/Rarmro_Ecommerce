@@ -1,0 +1,14 @@
+.banner-img-wrp img{
+    width: 100%;
+}
+.banner-img-wrp{
+     border-bottom: 1px solid black; 
+    padding-bottom: 4px;
+}
+.after-banner-text{
+    font-size: 16px;
+    color: #000;
+    text-align: center;
+    margin-top: 40px;
+    
+}
