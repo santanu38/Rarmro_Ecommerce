@@ -12,3 +12,191 @@
     margin-top: 40px;
     
 }
+.made-for-every-wrp{
+    margin-top: 40px;
+}
+.made-for-every-wrp h2{
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+.offer-card-wrp{
+    display: flex;
+    gap: 16px;
+}
+.offer-card-img-wrp img{
+    width: 100%;
+}
+.shop-purpose_item-title{
+    margin-top: 16px;
+}
+
+/* most loved  */
+.most-loved-kv {
+  width: 100%;
+  margin-top: 40px;
+}
+
+.most-loved-kv h2 {
+  font-size: 22px;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+/* ----------- TABS ------------ */
+
+.tabs-kv {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 20px;
+}
+
+.tabs-kv input {
+  display: none;
+}
+
+.tabs-kv label {
+  font-size: 15px;
+  cursor: pointer;
+  padding-bottom: 6px;
+  border-bottom: 2px solid transparent;
+}
+
+.tabs-kv input:checked + label {
+  font-weight: bold;
+  border-bottom: 2px solid black;
+}
+
+/* ------- TAB CONTENT ------- */
+           
+.product-card-wrp{
+    display: flex;
+    gap: 16px;
+}
+.tab-content-kv {
+
+  /* margin-top: 20px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px; */
+}
+
+#tab1:checked ~ #content1,
+#tab2:checked ~ #content2,
+#tab3:checked ~ #content3,
+#tab4:checked ~ #content4,
+#tab5:checked ~ #content5,
+#tab6:checked ~ #content6 {
+  display: grid;
+}
+
+/* -------- PRODUCT CARD -------- */
+
+.product-card-kv {
+  background: #fafafa;
+  padding: 10px;
+  border-radius: 5px;
+  position: relative;
+}
+
+.tag-kv {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: black;
+  color: white;
+  font-size: 10px;
+  padding: 4px 6px;
+}
+
+.main-img-kv {
+  width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.thumb-row-kv {
+  display: flex;
+  gap: 8px;
+  /* justify-content: center; */
+}
+
+.thumb-row-kv img {
+  width: 45px;
+  height: 50px;
+  border: 1px solid #aaa;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.product-box-ks {
+  margin-top: 24px;
+}
+
+.product-title-ks {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.price-row-ks {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.new-price-ks {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.old-price-ks {
+  color: gray;
+  text-decoration: line-through;
+  font-size: 15px;
+}
+
+.discount-ks {
+  font-weight: 700;
+  font-size: 14px;
+}
+.Shop-Tote-btn{
+   border: none;
+   background: #000;
+   margin: 20px auto;
+   color: #fff;
+   padding: 12px 22px;
+   font-size: 15px;
+   display: block;
+}
+.trending-now-wrp{
+    margin-top: 40px;
+}
+.trending-now-crads-wrp{
+    display: flex;
+    gap: 16px;
+}
+.trnding-card-img-wrp img{
+    width: 100%;
+}
+.trending-now-text{
+    margin-top: 16px;
+}
+.spotlight-wrp{
+    margin-top: 40px;
+}
+/* --------- RESPONSIVE ---------- */
+
+@media (max-width: 900px) {
+  .tab-content-kv {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .tabs-kv {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .tab-content-kv {
+    grid-template-columns: 1fr;
+  }
+}
