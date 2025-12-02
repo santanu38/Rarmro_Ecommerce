@@ -64,3 +64,146 @@ body {
     display: flex;
     align-items: center;
 }
+/* Hide hamburger on desktop */
+.hamburger {
+    font-size: 26px;
+    cursor: pointer;
+    display: none;
+}
+
+/* MOBILE SLIDE MENU */
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    left: -260px; /* hidden */
+    width: 260px;
+    height: 100%;
+    background: #fff;
+    box-shadow: 3px 0 10px rgba(0,0,0,0.2);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: 0.3s ease;
+    z-index: 999;
+}
+
+.mobile-menu a {
+    text-decoration: none;
+    color: #000;
+    font-size: 17px;
+}
+
+.close-btn {
+    font-size: 22px;
+    cursor: pointer;
+    align-self: flex-end;
+}
+
+/* footer */
+.footer {
+    padding: 20px 0px;
+    background: #e9e9e9;
+    
+}
+
+/* Accordion styles */
+.footer-accordion {
+    width: 100%;
+}
+
+.accordion-item {
+    border-bottom: 1px solid #bbb;
+}
+
+.accordion-header {
+    width: 100%;
+    background: none;
+    border: none;
+    padding: 15px 0px;
+    font-size: 16px;
+    text-align: left;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.accordion-header .arrow {
+    transition: transform 0.3s ease;
+}
+
+/* Content hidden by default */
+.accordion-content {
+     padding: 20px 0px;
+    display: none;
+}
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px 40px;
+}
+
+.footer-col h4 {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.footer-col p {
+    font-size: 14px;
+    margin: 6px 0;
+    cursor: pointer;
+}
+
+.footer-col p:hover {
+    text-decoration: underline;
+}
+
+/* Bottom section */
+.footer-bottom {
+    margin-top: 30px;
+}
+
+.footer-bottom h2 {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.social-row {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+}
+
+.social-row p {
+    font-weight: 600;
+}
+
+.social-row .icons i {
+    font-size: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+      .nav-wrp {
+        display: none; 
+    }
+
+    .hamburger {
+        display: block;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+    
+}

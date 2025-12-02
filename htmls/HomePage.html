@@ -7,7 +7,8 @@
     <link rel="stylesheet" href="../css/HomePage.css">
     <link rel="stylesheet" href="../css/Style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
 </head>
 <body>
     <header class="">
@@ -17,6 +18,9 @@
         <div class="bottom-header-wrp">
           <div class="uni-container header-bttom">
                 <div class="header-bottom-left">
+                     <div class="hamburger" id="hamburger">
+                        ☰
+                    </div>
                     <div class="logo-wrp">
                         <img src="../images/image_1.avif" alt="">
                     </div>
@@ -28,6 +32,7 @@
                         <a href="#" class="nav-link-rm">Featured Collections</a>
                         <a href="#" class="nav-link-rm">Shop by Video</a>
                     </div>
+                   
                 </div>
                 <div class="header-bottom-right">
                   <svg aria-hidden="true" fill="none" focusable="false" width="24" class="header__nav-icon icon icon-account" viewBox="0 0 24 24">
@@ -50,7 +55,17 @@
           </div>
         </div>
     </header>
+     <!-- MOBILE SLIDE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <span class="close-btn" id="closeBtn">✕</span>
 
+        <a href="#">B2G1</a>
+        <a href="#">New Arrivals</a>
+        <a href="#">Best Sellers</a>
+        <a href="#">Shop by Category</a>
+        <a href="#">Featured Collections</a>
+        <a href="#">Shop by Video</a>
+    </div>
     <section class="banner-wrp">
        <div class="banner-img-wrp">
           <img src="../images/Ends-soon1.webp" alt="">
@@ -252,8 +267,583 @@
        </div>
      </div>
      
-     <div class="spotlight-wrp">
+     <section class="spotlight-section">
 
-     </div>
+       <div class="uni-container">
+           <h2 class="spotlight-title">IN THE SPOTLIGHT</h2>
+
+        <div class="spotlight-container">
+
+          <!-- LEFT IMAGE -->
+          <div class="spotlight-left">
+            <img src="../images/IN_THE_SPOTLIGHT-1.webp" alt="Spotlight image">
+          </div>
+
+
+          <!-- RIGHT SLIDER SECTION -->
+          <div class="spotlight-right">
+
+           <button class="spotlight-prev">&#10094;</button>
+           <button class="spotlight-next">&#10095;</button>
+
+            <!-- SLIDER -->
+            <div class="spotlight-slider">
+
+              <div class="slide">
+                <img src="../images/IN_THE_SPOTLIGHT-2.webp">
+              </div>
+
+              <div class="slide">
+                <img src="../images/IN_THE_SPOTLIGHT-3.webp">
+              </div>
+
+              <div class="slide">
+                <img src="../images/IN_THE_SPOTLIGHT-3_copy.webp">
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+       </div>
+     </section>
+
+      <!-- iconic colections -->
+       <section class="iconic-section">
+        <div class="uni-container">
+
+          <h2 class="iconic-title">ICONIC COLLECTIONS</h2>
+
+          <div class="iconic-div-cont">
+            <!-- CUSTOM ARROWS -->
+            <button class="iconic-prev">&#10094;</button>
+            <button class="iconic-next">&#10095;</button>
+
+            <!-- SLIDER -->
+            <div class="iconic-slider">
+               <div class="iconic-card">
+                <img src="../images/iconic0.webp" alt="">
+                <p>MIRAGGIO & DEME</p>
+              </div>
+              <div class="iconic-card">
+                <img src="../images/iconic01.webp" alt="">
+                <p>MIRAGGIO & DEME</p>
+              </div>
+              <div class="iconic-card">
+                <img src="../images/ioconic1.webp" alt="">
+                <p>MIRAGGIO & DEME</p>
+              </div>
+
+              <div class="iconic-card">
+                <img src="../images/iconic2.webp" alt="">
+                <p>FIERCE</p>
+              </div>
+
+              <div class="iconic-card">
+                <img src="../images/iconic3.webp" alt="">
+                <p class="underline">BEYOND BASICS</p>
+              </div>
+
+              <div class="iconic-card">
+                <img src="../images/iconic4.webp" alt="">
+                <p>HOLIDAY</p>
+              </div>
+
+              
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- video slide -->
+       <section class="style-edit-section">
+        <div class="style-edit-container uni-container">
+
+          <h2 class="style-edit-title">THE STYLE EDIT</h2>
+
+          <!-- Custom Arrows -->
+          <button class="style-edit-prev">&#10094;</button>
+          <button class="style-edit-next">&#10095;</button>
+
+          <!-- SLIDER -->
+          <div class="style-edit-slider">
+
+            <!-- Video 1 -->
+            <div class="style-edit-card">
+              <video autoplay muted loop playsinline >
+                <source src="https://cdn.shopify.com/s/files/1/0092/3831/5068/files/whatmore_tn_bdc82606-b48c-48f5-bbb7-6e644f9147d3.mp4?v=1747742885" type="video/mp4">
+              </video>
+              <div class="style-edit-info">
+                <h4>VANILLA HOBO BAG</h4>
+                <p>₹ 4,249 <span>₹ 4,999</span></p>
+              </div>
+            </div>
+
+            <!-- Video 2 -->
+            <div class="style-edit-card">
+              <video autoplay muted loop playsinline>
+                <source src="https://cdn.shopify.com/s/files/1/0092/3831/5068/files/whatmore_tn_177733c4-f0e5-4359-a9eb-2079ef4d585b.mp4?v=1751265396%22" type="video/mp4">
+              </video>
+              <div class="style-edit-info">
+                <h4>MARTINA TOTE BAG</h4>
+                <p>₹ 4,289 <span>₹ 5,499</span></p>
+              </div>
+            </div>
+
+            <!-- Video 3 -->
+            <div class="style-edit-card">
+              <video autoplay muted loop playsinline>
+                <source src="https://cdn.shopify.com/s/files/1/0092/3831/5068/files/whatmore_tn_6457fb2d-d5a7-4707-a79c-af433c8ceef0.mp4?v=1747742865" type="video/mp4">
+              </video>
+              <div class="style-edit-info">
+                <h4>PISTACHIO BUCKET BAG</h4>
+                <p>₹ 2,799 <span>₹ 3,499</span></p>
+              </div>
+            </div>
+
+            <!-- Video 4 -->
+            <div class="style-edit-card">
+              <video autoplay muted loop playsinline>
+                <source src="https://cdn.shopify.com/s/files/1/0092/3831/5068/files/whatmore_tn_6c1ce8f7-a19b-4ae5-9a77-42cc28604abd.mp4?v=1747742852" type="video/mp4">
+              </video>
+              <div class="style-edit-info">
+                <h4>MANGO BUCKET BAG</h4>
+                <p>₹ 2,729 <span>₹ 3,499</span></p>
+              </div>
+            </div>
+
+            <!-- Video 5 -->
+            <div class="style-edit-card">
+              <video autoplay muted loop playsinline>
+                <source src="https://cdn.shopify.com/s/files/1/0092/3831/5068/files/whatmore_tn_76f8592c-b957-4505-8cd7-5bf66f1297b4.mp4?v=1747742881" type="video/mp4">
+              </video>
+              <div class="style-edit-info">
+                <h4>PARKER LAPTOP BAG</h4>
+                <p>₹ 4,199 <span>₹ 5,999</span></p>
+              </div>
+            </div>
+
+            <!-- Video 6 -->
+            <div class="style-edit-card">
+              <video autoplay muted loop playsinline>
+                <source src="https://cdn.shopify.com/s/files/1/0092/3831/5068/files/whatmore_tn_539fc989-e64d-4e17-b249-4ac2eff76078.mp4?v=1741258235" type="video/mp4">
+              </video>
+              <div class="style-edit-info">
+                <h4>SARAH SHOULDER BAG</h4>
+                <p>₹ 2,879 <span>₹ 3,999</span></p>
+              </div>
+            </div>
+            <div class="style-edit-card">
+              <video autoplay muted loop playsinline>
+                <source src="https://cdn.shopify.com/s/files/1/0092/3831/5068/files/whatmore_tn_a067bb0e-868b-4bc3-bb64-32ee8104c04f.mp4?v=1757570833" type="video/mp4">
+              </video>
+              <div class="style-edit-info">
+                <h4>SARAH SHOULDER BAG</h4>
+                <p>₹ 2,879 <span>₹ 3,999</span></p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- compare section -->
+       <section class="compare-section">
+
+        <div class="uni-container">
+            <h2 class="compare-title">SLIDE TO SWITCH</h2>
+
+            <div class="img-compare-container">
+
+              <!-- Base Image -->
+              <img src="../images/SLIDE_TO_SWITCH_2.webp" class="img-back">
+
+              <!-- Front image that will shrink / grow -->
+              <div class="img-front">
+                <img src="../images/SLIDE_TO_SWITCH_copy_2.webp" class="img-font">
+              </div>
+
+              <!-- Slider line & button -->
+              <div class="slider-line">
+                <div class="slider-btn">&#10095;</div>
+              </div>
+
+            </div>
+        </div>
+      </section>
+      
+      <!-- featured section -->
+       <div class="featured-wrapper">
+        <p class="featured-title">FEATURED ON</p>
+
+        <div class="slider-featured">
+          <div class="slide-track-featured">
+            <img src="../images/feat1.avif" alt="Cosmopolitan">
+            <img src="../images/feat2.webp" alt="Elle">
+            <img src="../images/feat3.avif" alt="Grazia">
+            <img src="../images/feat4.avif" alt="Bazaar">
+            <img src="../images/feat1.avif" alt="Cosmopolitan">
+            <img src="../images/feat2.webp" alt="Elle">
+            <img src="../images/feat3.avif" alt="Grazia">
+            <img src="../images/feat4.avif" alt="Bazaar">
+          </div>
+        </div>
+      </div>
+
+       <!-- footer -->
+        <footer class="footer">
+           <div class="uni-container">
+             <div class="footer-accordion">
+
+                <!-- Item 1 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        Top Searched on Miraggio
+                     <i class="fa-solid fa-chevron-down arrow"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="footer-grid">
+
+                            <div class="footer-col">
+                                <h4>Shop by Category</h4>
+                                <p>Trendy Tote Bags</p>
+                                <p>Cute Shoulder Bags</p>
+                                <p>Mini Bags for Women</p>
+                            </div>
+
+                            <div class="footer-col">
+                                <h4>&nbsp;</h4>
+                                <p>Stylish Sling Bags</p>
+                                <p>Clutches & Purses</p>
+                                <p>Small Bags for women</p>
+                            </div>
+
+                            <div class="footer-col">
+                                <h4>&nbsp;</h4>
+                                <p>Cross body Bags for Ladies</p>
+                                <p>Wallets & Card Holders for women</p>
+                                <p>Best Selling Miraggio Luxury bags</p>
+                            </div>
+
+                            <div class="footer-col">
+                                <h4>&nbsp;</h4>
+                                <p>Side Bags for Girls</p>
+                                <p>Cute Bag Charms</p>
+                                <p>Laptop Bags for Women</p>
+                            </div>
+
+                            <!-- Second section -->
+                            <div class="footer-col">
+                                <h4>Featured Collections</h4>
+                                <p>Summer Scoop</p>
+                                <p>Beyond Basics</p>
+                                <p>Cocktail Collection</p>
+                            </div>
+
+                            <div class="footer-col">
+                                <h4>&nbsp;</h4>
+                                <p>Holiday Collection</p>
+                                <p>Apricore Collection</p>
+                            </div>
+
+                            <div class="footer-col">
+                                <h4>&nbsp;</h4>
+                                <p>Capsule Collection</p>
+                                <p>Fierce Collection</p>
+                            </div>
+
+                            <div class="footer-col">
+                                <h4>&nbsp;</h4>
+                                <p>Miraggio&Deme</p>
+                                <p>Love Collection</p>
+                            </div>
+
+                            <!-- Third section -->
+                            <div class="footer-col">
+                                <h4>Others</h4>
+                                <p>Under 1999</p>
+                                <p>Shop by Video</p>
+                            </div>
+
+                            <div class="footer-col">
+                                <h4>&nbsp;</h4>
+                                <p>Best Sellers</p>
+                            </div>
+
+                            <div class="footer-col">
+                                <h4>&nbsp;</h4>
+                                <p>A/W'24</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Item 2 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        Purposeful Picks
+                       <i class="fa-solid fa-chevron-down arrow"></i>
+                    </button>
+                     <div class="accordion-content">
+                        <div class="footer-grid">
+
+                            <div class="footer-col">
+                               
+                                <p>Trendy Tote Bags</p>
+                               
+                            </div>
+
+                            <div class="footer-col">
+                               
+                                <p>Stylish Sling Bags</p>
+                                
+                            </div>
+
+                            <div class="footer-col">
+                                
+                                <p>Best Selling Miraggio Luxury bags</p>
+                            </div>
+
+                            <div class="footer-col">
+                                
+                                <p>Laptop Bags for Women</p>
+                            </div>
+
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        Get Support
+                        <i class="fa-solid fa-chevron-down arrow"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="footer-grid">
+
+                            <div class="footer-col">
+                               
+                                <p>Trendy Tote Bags</p>
+                               
+                            </div>
+
+                            <div class="footer-col">
+                               
+                                <p>Stylish Sling Bags</p>
+                                
+                            </div>
+
+                            <div class="footer-col">
+                                
+                                <p>Best Selling Miraggio Luxury bags</p>
+                            </div>
+
+                            <div class="footer-col">
+                                
+                                <p>Laptop Bags for Women</p>
+                            </div>
+
+                            
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bottom section -->
+            <div class="footer-bottom">
+                <h2>MIRAGGIO</h2>
+
+                <div class="social-row">
+                    <p>Follow Us On</p>
+                    <div class="icons">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-youtube"></i>
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                </div>
+            </div>
+           </div>
+        </footer>
+
+     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+   <!-- SLIDER SCRIPT -->
+<script>
+  $(document).ready(function () {
+    $('.spotlight-slider').slick({
+      slidesToShow: 1,
+      slidesToScroll: 1,
+      dots: true,
+      
+      infinite: true,
+      autoplay: true,
+      autoplaySpeed: 3000,
+       prevArrow: $('.spotlight-prev'),
+       nextArrow: $('.spotlight-next')
+    });
+  });
+
+ $(document).ready(function () {
+  $('.iconic-slider').slick({
+    slidesToShow: 4,
+    slidesToScroll: 1,
+    infinite: true,
+    dots: false,
+
+    prevArrow: $('.iconic-prev'),
+    nextArrow: $('.iconic-next'),
+
+    responsive: [
+      {
+        breakpoint: 1024,
+        settings: {
+          slidesToShow: 2
+        }
+      },
+      {
+        breakpoint: 600,
+        settings: {
+          slidesToShow: 1
+        }
+      }
+    ]
+  });
+});
+$(document).ready(function(){
+
+    $('.style-edit-slider').slick({
+      slidesToShow: 6,
+      slidesToScroll: 1,
+      arrows: true,
+      dots: false,
+      infinite: true,
+      autoplay: true,
+      autoplaySpeed: 3000,
+
+      prevArrow: $('.style-edit-prev'),
+      nextArrow: $('.style-edit-next'),
+
+      responsive: [
+        { breakpoint: 1200, settings: { slidesToShow: 4 }},
+        { breakpoint: 900, settings: { slidesToShow: 3 }},
+        { breakpoint: 600, settings: { slidesToShow: 2 }},
+        { breakpoint: 480, settings: { slidesToShow: 1 }}
+      ]
+    });
+
+  });
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const container = document.querySelector(".img-compare-container")
+  const frontImg = document.querySelector(".img-front")
+  const slider = document.querySelector(".slider-line")
+
+  if (!container || !frontImg || !slider) {
+    console.error("Slider elements not found")
+    return
+  }
+
+  let isDragging = false
+
+  /* ✅ DESKTOP */
+  slider.addEventListener("mousedown", startDrag)
+  container.addEventListener("mousemove", drag)
+  window.addEventListener("mouseup", stopDrag)
+
+  /* ✅ MOBILE */
+  slider.addEventListener("touchstart", startDrag)
+  container.addEventListener("touchmove", drag)
+  window.addEventListener("touchend", stopDrag)
+
+  function startDrag(e) {
+    isDragging = true
+  }
+
+  function stopDrag() {
+    isDragging = false
+  }
+
+  function drag(e) {
+  if (!isDragging) return;
+
+  const rect = container.getBoundingClientRect();
+  let x;
+
+  if (e.touches) {
+    x = e.touches[0].clientX - rect.left;
+  } else {
+    x = e.clientX - rect.left;
+  }
+
+  if (x < 0) x = 0;
+  if (x > rect.width) x = rect.width;
+
+  const percent = (x / rect.width) * 100;
+
+  // Reveal
+  frontImg.style.width = percent + "%";
+  slider.style.left = percent + "%";
+
+  // ✅ IMAGE MOVE EFFECT
+  const move = (percent - 50) * 0.4;
+
+  const backImg = document.querySelector(".img-back");
+  const frontInnerImg = document.querySelector(".img-front img");
+
+  backImg.style.transform = `translateX(${move}px)`;
+  frontInnerImg.style.transform = `translateX(${move}px)`;
+}
+   
+
+})
+</script>
+
+<!-- accordion functionality -->
+ <script>
+    const headers = document.querySelectorAll(".accordion-header");
+
+    headers.forEach(header => {
+        header.addEventListener("click", () => {
+            const content = header.nextElementSibling;
+            const arrow = header.querySelector(".arrow");
+
+            // Toggle visibility
+            content.style.display = content.style.display === "block" ? "none" : "block";
+
+            // Rotate arrow
+            arrow.style.transform = content.style.display === "block"
+                ? "rotate(180deg)"
+                : "rotate(0deg)";
+        });
+    });
+</script>
+
+<!-- mobile nav functionality -->
+ <script>
+    const hamburger = document.getElementById("hamburger");
+    const mobileMenu = document.getElementById("mobileMenu");
+    const closeBtn = document.getElementById("closeBtn");
+
+    // OPEN MENU
+    hamburger.addEventListener("click", () => {
+        mobileMenu.style.left = "0";
+    });
+
+    // CLOSE MENU
+    closeBtn.addEventListener("click", () => {
+        mobileMenu.style.left = "-260px";
+    });
+</script>
+
 </body>
 </html>
